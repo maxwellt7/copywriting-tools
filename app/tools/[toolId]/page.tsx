@@ -1,13 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import { TOOLS } from '@/lib/types';
 
 export default function ToolPage() {
   const params = useParams();
-  const router = useRouter();
   const toolId = params.toolId as string;
   
   const tool = TOOLS.find((t) => t.id === toolId);
